@@ -5,3 +5,5 @@ If you want to run it as homebrew put the .3dsx into the `3ds` folder.
 If you want it on your homescreen put the .cia file anywhere on the SD and install it with FBI.
 
 If you want to use a flashcart put the .3ds onto it. IDK how, i've never used em.
+
+Next step is [Running](https://github.com/ElijahZAwesome/Minicraft3DS/wiki/Running)
