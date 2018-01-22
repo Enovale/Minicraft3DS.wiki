@@ -1,1 +1,1 @@
-Next Page: [Running](https://github.com/ElijahZAwesome/Minicraft3DS/wiki/Running)
+Feel free to ask questions on GBATemp or DM me on discord (SanchoZAwesome#5067)
