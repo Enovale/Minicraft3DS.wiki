@@ -1,0 +1,1 @@
+Next Page: [Running](https://github.com/ElijahZAwesome/Minicraft3DS/wiki/Running)
