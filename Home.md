@@ -1,6 +1,6 @@
 Welcome to the Minicraft3DS wiki!
 
 **Table of Contents**
-* Building
+* [Building](https://github.com/ElijahZAwesome/Minicraft3DS/wiki/Building)
 * Installing
 * Running
