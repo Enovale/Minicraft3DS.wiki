@@ -26,6 +26,8 @@ This one was much harder in my experience. You can try that link if you wish but
 
 libpng/libjpeg-turbo: https://github.com/devkitPro/3ds_portlibs Just run `make zlib` and then `make install`, and then `make libpng` and `make libjpeg-turbo` and finally, `make install`. And you should be good!
 
+Last but not least on the dependency side, put makerom and bannertool into PATH, or put them in the project directory.
+
 Now all you have to do is download the source of this project and run build.bat and you should be set. Check the result folder for your output files.
 
 Next step is [Installing](https://github.com/ElijahZAwesome/Minicraft3DS/wiki/Installing)
