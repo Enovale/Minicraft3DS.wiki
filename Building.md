@@ -6,11 +6,11 @@ The installer (Complete Package) Should probably set up everything correctly, bu
 
 ctrulib by smea: https://github.com/smealum/ctrulib 
 
-I believe you can just run `make install` on the source and your done.
+Install devkitPro with the "installer script" listed on the readme.
 
 citro3d by fincs: https://github.com/fincs/citro3d
 
-Same goes.
+I believe `make install` works on this.
 
 sf2dlib by xerpi: https://github.com/xerpi/sf2dlib
 
