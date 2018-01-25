@@ -18,7 +18,7 @@ Same goes.
 
 sfillib by xerpi: https://github.com/xerpi/sfillib
 
-Same goes.
+Skip this one until after youve installed libpng and libjpeg-turbo.
 
 zlib: http://www.zlib.net/ 
 
