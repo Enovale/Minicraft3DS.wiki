@@ -10,7 +10,7 @@ Install devkitPro with the "installer script" listed on the readme.
 
 citro3d by fincs: https://github.com/fincs/citro3d
 
-I believe `make install` works on this.
+I believe `make install` works on this. I believe citro3d is included in devkitPro as well though
 
 sf2dlib by xerpi: https://github.com/xerpi/sf2dlib
 
