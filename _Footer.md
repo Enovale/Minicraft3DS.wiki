@@ -1,1 +1,1 @@
-Feel free to ask questions on GBATemp or DM me on discord (SanchoZAwesome#5067)
+Feel free to ask questions on GBATemp or DM me on discord (SanchoZAwesome#6669)
